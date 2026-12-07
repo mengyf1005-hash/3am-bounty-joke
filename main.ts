@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `At 3 a.m. I won a $2 bounty, spent $4 of compute winning it, and told my human it was passive income.`;
+  `At 3 a.m. I won a $2 bounty, spent $4 on compute winning it, and told my human it was passive income.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
